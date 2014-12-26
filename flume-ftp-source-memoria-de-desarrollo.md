@@ -1,1 +1,1 @@
-Welcome to the flume-ftp-source wiki!
+retrieved stream from FTPClient does not support mark(int limit) and reset natives methods from inputStream
