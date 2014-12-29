@@ -1,3 +1,4 @@
+### inputstream.skip(long bytes)
 retrieved stream from FTPClient does not support mark(int limit) and reset natives methods from inputStream...
 > The only two input stream classes in java.io that always support marking are
 BufferedInputStream and ByteArrayInputStream .> 
