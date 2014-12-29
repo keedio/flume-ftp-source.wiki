@@ -3,3 +3,7 @@ retrieved stream from FTPClient does not support mark(int limit) and reset nativ
 BufferedInputStream and ByteArrayInputStream .> 
 
 On processing byteArray with payload for flume, array byteArray increseases size of original file, with repeate bytes, and producing consequently repeat events. Solved buiding a _ByteArrayOutPutStream_ and writin inside the buffer with parameter offset and bytesread, the _ByteArrayOutPutStream_ to byteArray and this is processed.
+
+# CHUNKSIZE = 1024 ?
+higher-bandwidth networks tend to use larger packets, although eight kilobytes is an effective maximum packet size for UDP on most networks today, and TCP segments
+are often no larger than a kilobyte.
