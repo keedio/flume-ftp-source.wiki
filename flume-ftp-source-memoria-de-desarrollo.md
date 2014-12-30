@@ -11,7 +11,7 @@ On processing byteArray with payload for flume, array byteArray increseases size
 higher-bandwidth networks tend to use larger packets, although eight kilobytes is an effective maximum packet size for UDP on most networks today, and TCP segments
 are often no larger than a kilobyte.
 
-### saveMap(sizeFileList): recovering state of events 
+### SaveMap(sizeFileList): recovering state of events 
 para comprobar esta funcionalidad se ha generado un fichero sobre el que se anexan números incrementalmente, de modo que cada línea contiene un número, la anterior línea contiene el antecesor numérico y la siguiente contiene el predecesor, es decir:
 
 linea#1 contiene el 1
