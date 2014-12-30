@@ -26,5 +26,6 @@ Con la opción sink=file_roll se debe generar un archivo con todo el contenido d
 
 ### Dependencias externas:
 
-commons-net-3.3.jar
-/usr/local/src/apache-flume-1.4.0-bin/plugins.d/flume-ng-ftp/libext
+_commons-net-3.3.jar_
+
+_/usr/local/src/apache-flume-1.4.0-bin/plugins.d/flume-ng-ftp/libext_
