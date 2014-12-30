@@ -22,4 +22,4 @@ línea#n contiene el n
 
 Con la opción sink=file_roll se debe generar un archivo con todo el contenido del fichero, con la diferencia de que se debe mantener la integridad del contenido en su orden de procesado.
 
-![](https://drive.google.com/open?id=0B7TUCfvWgupTZ0drckdmdlVYZms&authuser=0)
+![](https://drive.google.com/file/d/0B7TUCfvWgupTZ0drckdmdlVYZms/view?usp=sharing)
