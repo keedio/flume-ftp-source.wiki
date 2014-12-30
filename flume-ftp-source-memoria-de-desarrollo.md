@@ -22,4 +22,4 @@ línea#n contiene el n
 
 Con la opción sink=file_roll se debe generar un archivo con todo el contenido del fichero, con la diferencia de que se debe mantener la integridad del contenido en su orden de procesado.
 
-![](https://lh3.googleusercontent.com/z4uNkieZC1T1hyUuVESsFOelJteUY4xRXzuDYtboM6bcNye5jQvUzAnL_efo0DfMZh6EaA=w1138-h473)
+![](https://github.com/keedio/flume-ftp-source/blob/flume_ftp_source_1.0.0/doc/image1.png)
