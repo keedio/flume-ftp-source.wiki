@@ -47,4 +47,5 @@ Con la opción sink=file_roll se debe generar un archivo con todo el contenido d
 `598658`
 `598659`
 `[root@lalazaro-centos-1 flume-ftp]# `
-![image1](https://drive.google.com/a/keedio.com/folderview?id=0B7TUCfvWgupTUGo0eDRMVXV3bHc&usp=sharing)
+![image1]
+https://drive.google.com/a/keedio.com/folderview?id=0B7TUCfvWgupTUGo0eDRMVXV3bHc&usp=sharing
