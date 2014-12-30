@@ -22,28 +22,28 @@ línea#n contiene el n
 
 Con la opción sink=file_roll se debe generar un archivo con todo el contenido del fichero, con la diferencia de que se debe mantener la integridad del contenido en su orden de procesado.
 
-[root@lalazaro-centos-1 flume-ftp]# tail -n 10 1419927533567-1 
-598641
-598642
-598643
-598644
-598645
-598646
-598647
-598648
-598649
+`[root@lalazaro-centos-1 flume-ftp]# tail -n 10 1419927533567-1 `
+`598641`
+`598642`
+`598643`
+`598644`
+`598645`
+`598646`
+`598647`
+`598648`
+`598649`
 
-[root@lalazaro-centos-1 flume-ftp]# rm 1419927533567-1 
-rm: ¿borrar el fichero regular «1419927533567-1»? (s/n) s
-[root@lalazaro-centos-1 flume-ftp]# head -n 10 1419929241461-1 
-598650
-598651
-598652
-598653
-598654
-598655
-598656
-598657
-598658
-598659
-[root@lalazaro-centos-1 flume-ftp]# 
+`[root@lalazaro-centos-1 flume-ftp]# rm 1419927533567-1 `
+`rm: ¿borrar el fichero regular «1419927533567-1»? (s/n) s`
+`[root@lalazaro-centos-1 flume-ftp]# head -n 10 1419929241461-1 `
+`598650`
+`598651`
+`598652`
+`598653`
+`598654`
+`598655`
+`598656`
+`598657`
+`598658`
+`598659`
+`[root@lalazaro-centos-1 flume-ftp]# `
