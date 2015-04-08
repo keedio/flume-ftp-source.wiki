@@ -1,0 +1,2 @@
+Los nombres del los ficheros descubiertos en el servidor ftp son grabados en objeto de tipo set y otro conjunto de tipo map. El set se purga entre pollings y se compara su contenido con el map, de modo que en ausencia de un fichero en el servidor, este no será añadido al set y esta ausencia hace el match en el map, que deberá borrar el elemento ausente en el set.
+![](https://drive.google.com/drive/u/0/#folders/0B-eh8GwBSOy8TV9hUE9weUNoWFk/0B_JC3hGfcNRbVXl4anh3dUpVdmM/0B_JC3hGfcNRbS3g3R0MwbTVmSUk/0B7TUCfvWgupTfk9MelR2VENkUlJUcXBVOXRBcko5WU1OeE9wWGhEY2VxRllQcENRWFhVNVk)
